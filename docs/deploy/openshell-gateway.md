@@ -17,6 +17,9 @@ TLS through and does not inspect HTTP methods in this policy. The engagement
 sandbox remains RoE-bound.
 See [ADR-0020](../adr/0020-public-web-openshell-boundary.md).
 
+To run the whole stack and this gateway on one always-on server, see
+[Decepticon on a persistent agent37 VM](decepticon-on-agent37-vm.md).
+
 ## Two replaceable axes (don't confuse them)
 
 - **Sandbox provider** — *what* backs the agent sandbox: `openshell` (default),
